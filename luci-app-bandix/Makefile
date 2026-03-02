@@ -10,8 +10,8 @@ LUCI_DEPENDS:=+luci-base +luci-lib-jsonc +curl +bandix
 
 PKG_MAINTAINER:=timsaya
 
-PKG_VERSION:=0.12.4
-PKG_RELEASE:=51
+PKG_VERSION:=0.12.5
+PKG_RELEASE:=52
 
 include $(TOPDIR)/feeds/luci/luci.mk
 
